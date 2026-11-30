@@ -9,7 +9,9 @@ mkdir -p build
 printf "Compiling for macOS(OSX)...\n" #i like calling it osx its shorter than macos idc if you dont like it its here and its staying
 clang++ -std=c++17 -O2 src/*.cpp -o build/assaultcube-cli
 printf "Done!\n"
+
 u="$(uname -s)"
+
 if (($"u" != "Darwin")); then 
 # i dont have zig and i dont wanna download it my terminal is also a crime scene i kept trying java/c++ syntax for the if
 # i recommend being sleep deprived 

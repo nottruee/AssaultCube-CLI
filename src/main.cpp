@@ -1,4 +1,5 @@
 #include "clearTerminal.h"
+#include "findPath.h"
 #include <iostream>
 #include <vector>
 
@@ -14,7 +15,8 @@ exec "./assaultcube.app/Contents/MacOS/assaultcube" \
      */
 
     clearTerminal(); // clear terminal kitty!
-    // bools
+    findPath(false); // check if this would work
+    // bool
     bool amIWantingToBeAFemboy = true;
     // strings
     std::string ourhome = "/Applications/AssaultCube.app";

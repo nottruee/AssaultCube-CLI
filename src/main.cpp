@@ -4,15 +4,6 @@
 #include <vector>
 
 int main() {
-    /*
-     * cd "/Applications/AssaultCube.app/Contents/gamedata" &&
-exec "./assaultcube.app/Contents/MacOS/assaultcube" \
-  --home="$HOME/Library/Application Support/assaultcube/v1.3" \
-  --init -w1637 -h1024 -z32 -a0 -t1 -s8
-     * i need to recreate this in c++ >_<
-     * so ill use my own paths right now so i dont have to ask
-     * should i worry about the agruments being able to be changed by the user not right now 
-     */
 
     clearTerminal(); // clear terminal kitty!
     findPath(false); // check if this would work
@@ -32,21 +23,19 @@ exec "./assaultcube.app/Contents/MacOS/assaultcube" \
     std::cout << "Options: \n1: launch\n2: edit arguments\n3: edit app info\n4: exit\n5: clear terminal\n"; // "edit app info" is the best thing i could come up with
     std::cout << "I like pink: "; // because i like pink
 
-    std::string input; // ask the user for an input to figure out what to do next
+    std::string input;
     getline(std::cin, input);
     switch (input[0]) {
         case '1': {
             std::string command = "cd \"" + ourhome + data + "\" && exec \"" + exec + "\" --home=\"" + homeeqthing + "\" ";
-            for (const auto& arg : arguments) {
-                command += arg + " ";
-            }
+            for (const auto& arg : arguments) command += arg + " ";
+
             std::cout << "Executing command\n\n"; // "you were sprayed by KillSwitch" tragic i got killed by an ai multiple times
             system(command.c_str()); // "rrawr" 
             std::cout << "\n"; // it should look better
             break; // why just be like java we dont need "break;"
         }
         case '2': {
-            //so how do i print arguments then allow the user to edit them(one at a time)
             std::cout << "Current arguments:\n";
             for (size_t i = 0; i < arguments.size(); ++i) {
                 std::cout << i + 1 << ": " << arguments[i] << "\n";

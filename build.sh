@@ -22,7 +22,7 @@ if (($"u" != "Darwin")); then
     printf "Skipping lix(Linux i cant spell) uname: "; uname -s # i missed another
 fi
 
-if (( 0 == 1 )); then # not building for windows yet
+if (( $"u" != "Darwin" )); then # not building for windows yet
     printf "Compiling for Windows...\n"
     x86_64-w64-mingw32-g++ -std=c++17 -O2 src/*.cpp -o build/assaultcube-cli.exe
     printf "Done!\n"

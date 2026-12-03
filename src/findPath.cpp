@@ -19,5 +19,6 @@ int findPath(bool shouldfind) {
     #elif defined(__linux__)
     std::cout << ".LINUX\n";
     #endif
-    return 1;
+    
+    return 0;
 }

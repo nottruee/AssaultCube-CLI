@@ -6,7 +6,7 @@
 int main() {
 
     clearTerminal(); // clear terminal kitty!
-    findPath(false); // check if this would work
+    findPath(false);
     // bool
     bool amIWantingToBeAFemboy = true;
     // strings

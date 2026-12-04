@@ -11,7 +11,7 @@ int findPath(bool shouldfind) {
     if (std::filesystem::exists(path)) {
         std::cout << "AssaultCube.app found at: " << path << "\n";
     } else {
-        std::cout << "IM DA RETTATARWTED\n";
+        std::cout << "IM DA RETTATARWTDED\n"; // retarded
         return 1;
     }
     #elif defined(_WIN32) || defined(_WIN64)
